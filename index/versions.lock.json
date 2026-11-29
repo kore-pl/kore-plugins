@@ -118,6 +118,10 @@
       {
         "version": "0.3.6",
         "sha256": "990611c062aa6e335c8691110321c5c2cfb2b52a5a29acdb53d99dcc3f73bcc3"
+      },
+      {
+        "version": "0.3.7",
+        "sha256": "f5920acd1c51fa0243f576c83a28e89bea4f6dcbd94fabfad48abadc11bdbb70"
       }
     ],
     "ssl": [
