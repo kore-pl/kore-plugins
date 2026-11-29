@@ -80,6 +80,10 @@
       {
         "version": "0.8.3",
         "sha256": "ef8eb174845c364d8f097db4ca7a13f565788febdd1356ccf0009b3d276ce6db"
+      },
+      {
+        "version": "0.9.0",
+        "sha256": "781ffe8b99764ee98a802466e4c16a4fe8435138e078fa221835665a3a9850f3"
       }
     ],
     "file": [
