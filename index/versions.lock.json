@@ -88,6 +88,10 @@
       {
         "version": "0.10.1",
         "sha256": "aa594e9a8af8841851affbb85e6d31fe6066d660c22b5ef0f90d686e33958217"
+      },
+      {
+        "version": "0.10.2",
+        "sha256": "5a8e3aa9055de2cb9f9d32cc1f3674839a66879d4cf1a707152e3edbfff5a8d4"
       }
     ],
     "file": [
@@ -894,6 +898,10 @@
       {
         "version": "0.8.2",
         "sha256": "531bbc5bcc351c2edbbff106f690a1ea77e329b669373af5a27bea82189ba71f"
+      },
+      {
+        "version": "0.9.0",
+        "sha256": "5dc7bca404d51693e8ad6f1ea9d006bc853a36745117a79980b261adb8784fc8"
       }
     ],
     "container": [
