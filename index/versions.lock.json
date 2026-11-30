@@ -694,6 +694,10 @@
       {
         "version": "0.6.0",
         "sha256": "eaee8be25b02d9d6cb08d34ae09ced9e75e6bf7ae9b1e9b9c4c920eca47be948"
+      },
+      {
+        "version": "0.6.1",
+        "sha256": "24272eb6803a46653d323f83764c18ddf1580dc823733ba89a08e1a00e435b0e"
       }
     ],
     "redis": [
@@ -912,6 +916,10 @@
       {
         "version": "0.6.1",
         "sha256": "9923c35d58d8a07c643fb67b03517ee39f6ff4d5ec81e987ee7da5b53e848995"
+      },
+      {
+        "version": "0.6.2",
+        "sha256": "59f0fd70c3d4661352a3218e15f075098710a428f2296160f3247cc2ccee1d6a"
       }
     ],
     "app-deploy": [
