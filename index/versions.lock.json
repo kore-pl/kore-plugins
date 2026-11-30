@@ -318,6 +318,10 @@
       {
         "version": "0.5.3",
         "sha256": "068bd62741ffd7fd5fa43456de5d5d35b8cc1df021313389d3a3b1fd262ef6f4"
+      },
+      {
+        "version": "0.6.0",
+        "sha256": "950cc2ddef66a42b52d438149c9ae40c09caa598c315acbb0743656161ffb573"
       }
     ],
     "monitor": [
