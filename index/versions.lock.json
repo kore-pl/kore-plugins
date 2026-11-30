@@ -890,6 +890,10 @@
       {
         "version": "0.8.1",
         "sha256": "d7daad67b90831cb0d6011b4342e2704d9c73066a41e30dd7fcde908ca1617bb"
+      },
+      {
+        "version": "0.8.2",
+        "sha256": "531bbc5bcc351c2edbbff106f690a1ea77e329b669373af5a27bea82189ba71f"
       }
     ],
     "container": [
