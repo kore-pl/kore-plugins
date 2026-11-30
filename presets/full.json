@@ -52,7 +52,7 @@
     },
     {
       "id": "dns",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "desired": "disabled"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "id": "db-postgres",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "desired": "disabled"
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "id": "container",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "desired": "disabled"
     },
     {
