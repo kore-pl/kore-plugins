@@ -310,6 +310,10 @@
       {
         "version": "0.5.1",
         "sha256": "032845be848de5fbc3ae19a7ec9efe780cddf0a2e22fd555ec3a4a710f93f112"
+      },
+      {
+        "version": "0.5.2",
+        "sha256": "0f33f5c8fe42d002d437df4ba7f74e4deb485d3c9b1e094f32370be538471054"
       }
     ],
     "monitor": [

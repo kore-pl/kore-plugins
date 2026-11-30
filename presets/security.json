@@ -7,7 +7,7 @@
   "plugins": [
     {
       "id": "ssh-guard",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "desired": "enabled"
     },
     {
