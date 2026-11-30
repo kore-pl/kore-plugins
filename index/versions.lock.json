@@ -842,6 +842,10 @@
       {
         "version": "0.5.4",
         "sha256": "6873f0d317b736664979782514bace6514cc9de851ca5c6df81550afd31d9a7c"
+      },
+      {
+        "version": "0.6.0",
+        "sha256": "5728a3d8304976cce2bcf90ecaa0547bc16af2166a9d87ee191325a254087e81"
       }
     ],
     "container": [
