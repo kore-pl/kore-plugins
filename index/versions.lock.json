@@ -656,6 +656,10 @@
       {
         "version": "0.5.3",
         "sha256": "ad2cf520054b12c5d7eaea440029e6b36db1d406926da4a3ec11a69b56fbbe1e"
+      },
+      {
+        "version": "0.6.2",
+        "sha256": "c7966d3ecaed278e3f060e15a473b26206cea4682a66d67e9c4e608a62e2371e"
       }
     ],
     "db-postgres": [
