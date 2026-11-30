@@ -311,7 +311,7 @@
       "size_bytes": 2965518,
       "sha256": "1a65e5801a705238e3673067a50e161c1808284599c4b510b055eb34dec82543",
       "download_url": "https://github.com/kore-pl/kore-plugin-waf/releases/download/v0.7.2/waf-0.7.2.tar.gz",
-      "requires_kore": ">=0.1.0 <0.2.0",
+      "requires_kore": ">=0.1.14 <0.2.0",
       "depends_on": [],
       "conflicts": [],
       "scenario_tags": [
