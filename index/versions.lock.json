@@ -548,6 +548,10 @@
       {
         "version": "0.4.1",
         "sha256": "d9e7d17029ffacbc0160ccb8161569785f92c612bdfb4f94b9c12e78c6ae140a"
+      },
+      {
+        "version": "0.4.2",
+        "sha256": "75f31b391257aefefe44d93c0323118e45aea9e45c10a60982847a0b95d662f5"
       }
     ],
     "runtime-python": [
@@ -602,6 +606,10 @@
       {
         "version": "0.5.0",
         "sha256": "cc9d8712575f6d04c4192c9ceb25aaf5732a516b1bdcd6c3f71b07b20182252a"
+      },
+      {
+        "version": "0.5.1",
+        "sha256": "651eeb36e6571ce765870e2f72bf12570232f0c904abcc726e26d26eb0b01439"
       }
     ],
     "db-mysql": [
