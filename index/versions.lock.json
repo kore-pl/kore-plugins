@@ -726,6 +726,10 @@
       {
         "version": "0.6.1",
         "sha256": "24272eb6803a46653d323f83764c18ddf1580dc823733ba89a08e1a00e435b0e"
+      },
+      {
+        "version": "0.7.0",
+        "sha256": "9833e84547d4b0a7bfe2bd4fd4b84ea481412692bcabc418e2adcb1aa25f2c1f"
       }
     ],
     "redis": [
@@ -756,6 +760,10 @@
       {
         "version": "0.6.2",
         "sha256": "08cbc73ea95e6eb27509260b70273a173ffdd350f3d5cbd923192781b665a254"
+      },
+      {
+        "version": "0.7.0",
+        "sha256": "cd6ee88b308961ead7cabbfac7f1cbf394462da54440b1db265d580199b26ac1"
       }
     ],
     "backup": [
@@ -844,6 +852,10 @@
       {
         "version": "0.4.0",
         "sha256": "88ecf7d534d8864c5be936d7cadb678fe5c13c610d638a52d0d727c24fe9d3af"
+      },
+      {
+        "version": "0.5.0",
+        "sha256": "da0cce81e210e76853e290d409cc30f719c1f9db0870ec0c8c45969d4b2f5ac9"
       }
     ],
     "waf": [

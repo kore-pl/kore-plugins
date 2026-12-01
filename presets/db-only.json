@@ -12,7 +12,7 @@
     },
     {
       "id": "db-postgres",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "desired": "disabled"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "id": "redis",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "desired": "enabled"
     }
   ]
