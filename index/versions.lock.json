@@ -822,6 +822,10 @@
       {
         "version": "0.6.0",
         "sha256": "a5043d36d951c53f8bbff167cf300fd865793243bc315d955a18f41b743acbe4"
+      },
+      {
+        "version": "0.7.0",
+        "sha256": "d0d74076cfda4f5ab95c85d344e8ee96b9aff9ee5723caee611f9f8fe3ab4d8d"
       }
     ],
     "firewall": [
