@@ -352,6 +352,23 @@
       ]
     },
     {
+      "id": "network",
+      "name": "网络管理插件",
+      "version": "0.1.0",
+      "depth_level": "production",
+      "lifecycle": "lazy",
+      "size_bytes": 1569964,
+      "sha256": "f0cf8fc926bcb342030d8facc7d307790e1cfae3ffffefcf91e67c4db69a4bf1",
+      "download_url": "https://github.com/kore-pl/kore-plugin-network/releases/download/v0.1.0/network-0.1.0.tar.gz",
+      "requires_kore": ">=0.1.0 <0.2.0",
+      "depends_on": [],
+      "conflicts": [],
+      "scenario_tags": [
+        "ops",
+        "sec"
+      ]
+    },
+    {
       "id": "terminal",
       "name": "Web 终端插件",
       "version": "0.2.2",

@@ -1133,6 +1133,12 @@
         "version": "0.3.2",
         "sha256": "6a4614fe44492dcbf3cb9f6c0498730fe28fc1a61b80410f263a041b91b09a27"
       }
+    ],
+    "network": [
+      {
+        "version": "0.1.0",
+        "sha256": "f0cf8fc926bcb342030d8facc7d307790e1cfae3ffffefcf91e67c4db69a4bf1"
+      }
     ]
   }
 }
