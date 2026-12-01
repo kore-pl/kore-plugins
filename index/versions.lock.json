@@ -376,6 +376,10 @@
       {
         "version": "0.6.0",
         "sha256": "d3c8c1542540ef1694d64d165e1d70a688c49f8c97923e71f086c93ddd0b738e"
+      },
+      {
+        "version": "0.7.0",
+        "sha256": "bbcc42e3340bfd4d59f3e38a2b8138edfa1b90087ae35f895cdfb4f569809278"
       }
     ],
     "logs": [
