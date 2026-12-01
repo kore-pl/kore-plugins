@@ -964,6 +964,10 @@
       {
         "version": "0.6.2",
         "sha256": "59f0fd70c3d4661352a3218e15f075098710a428f2296160f3247cc2ccee1d6a"
+      },
+      {
+        "version": "0.6.3",
+        "sha256": "0a9da00b2141929d90d240133e3c6f381e1baedf14802a7ae877e7a120ecf4b2"
       }
     ],
     "app-deploy": [
@@ -1010,6 +1014,10 @@
       {
         "version": "0.4.2",
         "sha256": "9cb53ea2a7fc0d0cbc3ae4b93ba304078bc13d65442e33a1aced26f94899e9f9"
+      },
+      {
+        "version": "0.4.3",
+        "sha256": "2af00245bf2d57c6e3836f0c781c9fbd4210cac56b7879836d2f79e9331220b6"
       }
     ],
     "terminal": [

@@ -102,12 +102,12 @@
     },
     {
       "id": "container",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "desired": "disabled"
     },
     {
       "id": "app-deploy",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "desired": "disabled"
     }
   ]
