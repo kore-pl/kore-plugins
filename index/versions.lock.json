@@ -180,6 +180,10 @@
       {
         "version": "0.8.1",
         "sha256": "76f08d12fb211686a752331e7fa215765cf471d350dc6696aca42c8829567854"
+      },
+      {
+        "version": "0.9.0",
+        "sha256": "bce3afa77bc925f1b0e3d725acae65f45f5df87236b98e3858066b9d2ff0a4c4"
       }
     ],
     "integrity": [
