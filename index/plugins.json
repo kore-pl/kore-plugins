@@ -106,7 +106,7 @@
       "version": "0.6.0",
       "depth_level": "production",
       "lifecycle": "lazy",
-      "size_bytes": 2888388,
+      "size_bytes": 2888389,
       "sha256": "950cc2ddef66a42b52d438149c9ae40c09caa598c315acbb0743656161ffb573",
       "download_url": "https://github.com/kore-pl/kore-plugin-ssh-guard/releases/download/v0.6.0/ssh-guard-0.6.0.tar.gz",
       "requires_kore": ">=0.1.12 <0.2.0",
