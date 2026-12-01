@@ -742,6 +742,10 @@
       {
         "version": "0.7.0",
         "sha256": "9833e84547d4b0a7bfe2bd4fd4b84ea481412692bcabc418e2adcb1aa25f2c1f"
+      },
+      {
+        "version": "0.7.1",
+        "sha256": "59172c2dca6fd9f7334ee1a2fd92801e3315efe35cc672ce107efb9795cb80c3"
       }
     ],
     "redis": [

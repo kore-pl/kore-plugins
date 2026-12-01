@@ -236,12 +236,12 @@
     {
       "id": "db-postgres",
       "name": "PostgreSQL 管理插件",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "depth_level": "production",
       "lifecycle": "lazy",
-      "size_bytes": 1739751,
-      "sha256": "9833e84547d4b0a7bfe2bd4fd4b84ea481412692bcabc418e2adcb1aa25f2c1f",
-      "download_url": "https://github.com/kore-pl/kore-plugin-db-postgres/releases/download/v0.7.0/db-postgres-0.7.0.tar.gz",
+      "size_bytes": 1740162,
+      "sha256": "59172c2dca6fd9f7334ee1a2fd92801e3315efe35cc672ce107efb9795cb80c3",
+      "download_url": "https://github.com/kore-pl/kore-plugin-db-postgres/releases/download/v0.7.1/db-postgres-0.7.1.tar.gz",
       "requires_kore": ">=0.1.0 <0.2.0",
       "depends_on": [],
       "conflicts": [
