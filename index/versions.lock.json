@@ -338,6 +338,10 @@
       {
         "version": "0.6.0",
         "sha256": "950cc2ddef66a42b52d438149c9ae40c09caa598c315acbb0743656161ffb573"
+      },
+      {
+        "version": "0.7.0",
+        "sha256": "ce95983cb5cc7907089d68a2579a7524a3ba6cce314b78f7ec85d94d138d4ca6"
       }
     ],
     "monitor": [
