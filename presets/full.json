@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "full",
   "name": "全量",
-  "description": "引用 21 个场景插件：site 为 resident 且默认启用（本预设唯一常驻，声明 8 MiB）；索引全局 resident 仅 site 与 terminal 两个（符合推荐 ≤2），本预设未引用 terminal；echo / monitor 及其余插件均为 lazy、按需启用；含 basic 级插件，非开箱可用。db-mysql 与 db-postgres 索引声明互斥，两者均引用但仅 db-mysql 可由用户按场景启用。",
+  "description": "引用 27 个场景插件：site 为 resident 且默认启用（本预设唯一常驻，声明 8 MiB）；索引全局 resident 仅 site 与 terminal 两个（符合推荐 ≤2），本预设未引用 terminal；echo / monitor 及其余插件均为 lazy、按需启用；含 basic 级插件，非开箱可用。db-mysql 与 db-postgres 索引声明互斥，两者均引用但仅 db-mysql 可由用户按场景启用。",
   "out_of_box": false,
   "plugins": [
     {
@@ -53,6 +53,11 @@
     {
       "id": "dns",
       "version": "0.5.4",
+      "desired": "disabled"
+    },
+    {
+      "id": "network",
+      "version": "0.1.0",
       "desired": "disabled"
     },
     {
@@ -108,6 +113,31 @@
     {
       "id": "app-deploy",
       "version": "0.4.3",
+      "desired": "disabled"
+    },
+    {
+      "id": "terminal",
+      "version": "0.2.3",
+      "desired": "disabled"
+    },
+    {
+      "id": "process",
+      "version": "0.3.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "discover",
+      "version": "0.3.2",
+      "desired": "disabled"
+    },
+    {
+      "id": "service",
+      "version": "0.2.0",
+      "desired": "disabled"
+    },
+    {
+      "id": "sysconfig",
+      "version": "0.3.0",
       "desired": "disabled"
     }
   ]
