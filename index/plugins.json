@@ -427,6 +427,46 @@
         "system:read",
         "proc:read"
       ]
+    },
+    {
+      "id": "service",
+      "name": "服务管理插件",
+      "version": "0.2.0",
+      "depth_level": "production",
+      "lifecycle": "lazy",
+      "size_bytes": 2833237,
+      "sha256": "bd36382d8c8454d0682841e7c5e66ece36b08063d79ac88265e3a7369f912522",
+      "download_url": "https://github.com/kore-pl/kore-plugin-service/releases/download/v0.2.0/service-0.2.0.tar.gz",
+      "requires_kore": ">=0.1.15 <0.2.0",
+      "depends_on": [],
+      "conflicts": [],
+      "scenario_tags": [
+        "ops"
+      ],
+      "capabilities": [
+        "system:read",
+        "system:admin"
+      ]
+    },
+    {
+      "id": "sysconfig",
+      "name": "系统设置插件",
+      "version": "0.3.0",
+      "depth_level": "production",
+      "lifecycle": "lazy",
+      "size_bytes": 2903854,
+      "sha256": "2c4e236ae88d26af441b874e84cae318399bf4b884e166ba54ff82489200714e",
+      "download_url": "https://github.com/kore-pl/kore-plugin-sysconfig/releases/download/v0.3.0/sysconfig-0.3.0.tar.gz",
+      "requires_kore": ">=0.1.15 <0.2.0",
+      "depends_on": [],
+      "conflicts": [],
+      "scenario_tags": [
+        "ops"
+      ],
+      "capabilities": [
+        "system:read",
+        "system:admin"
+      ]
     }
   ]
 }
