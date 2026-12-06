@@ -454,7 +454,7 @@
       "version": "0.3.0",
       "depth_level": "production",
       "lifecycle": "lazy",
-      "size_bytes": 2903853,
+      "size_bytes": 2903854,
       "sha256": "2c4e236ae88d26af441b874e84cae318399bf4b884e166ba54ff82489200714e",
       "download_url": "https://github.com/kore-pl/kore-plugin-sysconfig/releases/download/v0.3.0/sysconfig-0.3.0.tar.gz",
       "requires_kore": ">=0.1.15 <0.2.0",
