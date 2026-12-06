@@ -1147,6 +1147,34 @@
         "version": "0.1.0",
         "sha256": "f0cf8fc926bcb342030d8facc7d307790e1cfae3ffffefcf91e67c4db69a4bf1"
       }
+    ],
+    "service": [
+      {
+        "version": "0.1.0",
+        "sha256": "64c8bf3853d9c02607fb7530b56ce9e835d34c79ddb6cb13cb5d0bfe85a3ee2c"
+      },
+      {
+        "version": "0.1.1",
+        "sha256": "7ee7d3eb493b2fac89d20d085f6dce91e2e8a23eccc25987e9fce562c6f0d5bb"
+      },
+      {
+        "version": "0.2.0",
+        "sha256": "bd36382d8c8454d0682841e7c5e66ece36b08063d79ac88265e3a7369f912522"
+      }
+    ],
+    "sysconfig": [
+      {
+        "version": "0.1.0",
+        "sha256": "8aebc4618d7df8d84ae7506affb552bf4cbb7af6f814bd0d51164d50eaf517af"
+      },
+      {
+        "version": "0.1.1",
+        "sha256": "aab27cd477a04ec47833fd717f02b577447e3cc798f2348e83c27630e68810fb"
+      },
+      {
+        "version": "0.3.0",
+        "sha256": "2c4e236ae88d26af441b874e84cae318399bf4b884e166ba54ff82489200714e"
+      }
     ]
   }
 }
