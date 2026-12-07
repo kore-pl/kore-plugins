@@ -480,6 +480,10 @@
       {
         "version": "0.5.4",
         "sha256": "027c80727e4858c0d9eaee054bcad6c846161663345f94cf50175a20faa98602"
+      },
+      {
+        "version": "0.6.1",
+        "sha256": "eb3fc3219c56d4081b9dec6fbaae71e044bae12f30893796096efae27208885d"
       }
     ],
     "runtime-php": [
@@ -680,6 +684,10 @@
       {
         "version": "0.7.1",
         "sha256": "228b7c8b21d992b2200e5db788b3356a53af61e11f32f2657f7ca46878a538f9"
+      },
+      {
+        "version": "0.10.0",
+        "sha256": "45fef1b385643be686746973c907fc7a7b45459f20660f18a3aef0ee197161dd"
       }
     ],
     "db-postgres": [
@@ -750,6 +758,10 @@
       {
         "version": "0.7.1",
         "sha256": "59172c2dca6fd9f7334ee1a2fd92801e3315efe35cc672ce107efb9795cb80c3"
+      },
+      {
+        "version": "0.11.0",
+        "sha256": "39e1321757232b47cf5524ba3e12dfb612093ae0d601ab8beb7fccde6720bf6b"
       }
     ],
     "redis": [
@@ -784,6 +796,10 @@
       {
         "version": "0.7.0",
         "sha256": "cd6ee88b308961ead7cabbfac7f1cbf394462da54440b1db265d580199b26ac1"
+      },
+      {
+        "version": "0.8.0",
+        "sha256": "a032f918e9785c0b387df5272e7a2a3e1f0103452b70fb72cbf5f0d2f3907440"
       }
     ],
     "backup": [
@@ -1012,6 +1028,10 @@
       {
         "version": "0.6.3",
         "sha256": "0a9da00b2141929d90d240133e3c6f381e1baedf14802a7ae877e7a120ecf4b2"
+      },
+      {
+        "version": "0.6.6",
+        "sha256": "063eb8a45bfbfed2031070dfc3b735e667f8dd38c1cc150fa74b8e5b5a502fbe"
       }
     ],
     "app-deploy": [
