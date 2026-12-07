@@ -1192,6 +1192,10 @@
       {
         "version": "0.2.1",
         "sha256": "f75fe2fbcaaa48c0db395b01daf87438cd9337ea1341625f8328902d3833e695"
+      },
+      {
+        "version": "0.2.2",
+        "sha256": "8a3e3a8c45344f116d47ca739639a275f1ce1d93492517e49c1918507e74ca1e"
       }
     ],
     "sysconfig": [
