@@ -1032,6 +1032,10 @@
       {
         "version": "0.6.6",
         "sha256": "063eb8a45bfbfed2031070dfc3b735e667f8dd38c1cc150fa74b8e5b5a502fbe"
+      },
+      {
+        "version": "0.6.7",
+        "sha256": "34db2bed0dbb53d9a0cd0923b0197558cc6e3feb6cd4765c14229df547b46b85"
       }
     ],
     "app-deploy": [
