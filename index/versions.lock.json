@@ -96,6 +96,10 @@
       {
         "version": "0.11.1",
         "sha256": "f337f29c82cd6fc6d15f81ed7c470cadc0affd8f346a924f4d6a349ff0b26df1"
+      },
+      {
+        "version": "0.12.1",
+        "sha256": "756ffb608c85f11980ceee8e1d53d693c10a96c19698c386152a91962c95b8d4"
       }
     ],
     "file": [
@@ -850,6 +854,10 @@
       {
         "version": "0.7.0",
         "sha256": "d0d74076cfda4f5ab95c85d344e8ee96b9aff9ee5723caee611f9f8fe3ab4d8d"
+      },
+      {
+        "version": "0.7.1",
+        "sha256": "da7cd0dc71e55370c2d7ed42737252622451181ee5e8f58cb8ef7ecdb8cc8669"
       }
     ],
     "firewall": [
