@@ -1335,6 +1335,18 @@
         "version": "0.3.2",
         "sha256": "1e1103a1961804fa9a9e2cd69c57d773f48f7628419835d4eff3aafa85b70aea"
       }
+    ],
+    "panel-desktop": [
+      {
+        "version": "0.1.1",
+        "sha256": "ad9e06171d83c39d908d120811ddcec2e2f8e6b28db85e29ead135b2007fde67"
+      }
+    ],
+    "panel-web": [
+      {
+        "version": "0.1.1",
+        "sha256": "c9f7ee7f938f1a3a78eab876cbfcd9a4d20bc26cc00dc8271d01f2755697c220"
+      }
     ]
   }
 }

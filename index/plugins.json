@@ -467,6 +467,38 @@
         "system:read",
         "system:admin"
       ]
+    },
+    {
+      "id": "panel-desktop",
+      "name": "桌面管理面板",
+      "version": "0.1.1",
+      "depth_level": "production",
+      "lifecycle": "lazy",
+      "size_bytes": 1483213,
+      "sha256": "ad9e06171d83c39d908d120811ddcec2e2f8e6b28db85e29ead135b2007fde67",
+      "download_url": "https://github.com/kore-pl/kore-plugin-panel-desktop/releases/download/v0.1.1/panel-desktop-0.1.1.tar.gz",
+      "requires_kore": ">=0.1.20 <0.3.0",
+      "depends_on": [],
+      "conflicts": [],
+      "scenario_tags": [
+        "ops"
+      ]
+    },
+    {
+      "id": "panel-web",
+      "name": "Web 管理面板",
+      "version": "0.1.1",
+      "depth_level": "production",
+      "lifecycle": "lazy",
+      "size_bytes": 2210878,
+      "sha256": "c9f7ee7f938f1a3a78eab876cbfcd9a4d20bc26cc00dc8271d01f2755697c220",
+      "download_url": "https://github.com/kore-pl/kore-plugin-panel-web/releases/download/v0.1.1/panel-web-0.1.1.tar.gz",
+      "requires_kore": ">=0.1.20 <0.3.0",
+      "depends_on": [],
+      "conflicts": [],
+      "scenario_tags": [
+        "ops"
+      ]
     }
   ]
 }
