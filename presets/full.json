@@ -7,137 +7,137 @@
   "plugins": [
     {
       "id": "echo",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "desired": "enabled"
     },
     {
       "id": "site",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "desired": "enabled"
     },
     {
       "id": "file",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "desired": "disabled"
     },
     {
       "id": "ssl",
-      "version": "0.9.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "integrity",
-      "version": "0.6.1",
-      "desired": "disabled"
-    },
-    {
-      "id": "cron",
       "version": "0.9.1",
       "desired": "disabled"
     },
     {
+      "id": "integrity",
+      "version": "0.6.2",
+      "desired": "disabled"
+    },
+    {
+      "id": "cron",
+      "version": "0.9.2",
+      "desired": "disabled"
+    },
+    {
       "id": "ssh-guard",
-      "version": "0.7.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "monitor",
-      "version": "0.7.0",
-      "desired": "enabled"
-    },
-    {
-      "id": "logs",
-      "version": "0.5.5",
-      "desired": "disabled"
-    },
-    {
-      "id": "dns",
-      "version": "0.6.1",
-      "desired": "disabled"
-    },
-    {
-      "id": "network",
-      "version": "0.2.1",
-      "desired": "disabled"
-    },
-    {
-      "id": "runtime-php",
-      "version": "0.4.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "runtime-node",
-      "version": "0.4.2",
-      "desired": "disabled"
-    },
-    {
-      "id": "runtime-python",
-      "version": "0.5.1",
-      "desired": "disabled"
-    },
-    {
-      "id": "db-mysql",
-      "version": "0.10.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "db-postgres",
-      "version": "0.11.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "redis",
-      "version": "0.8.0",
-      "desired": "disabled"
-    },
-    {
-      "id": "backup",
       "version": "0.7.1",
       "desired": "disabled"
     },
     {
-      "id": "firewall",
-      "version": "0.5.0",
+      "id": "monitor",
+      "version": "0.7.1",
+      "desired": "enabled"
+    },
+    {
+      "id": "logs",
+      "version": "0.5.6",
       "desired": "disabled"
     },
     {
-      "id": "waf",
-      "version": "0.9.0",
+      "id": "dns",
+      "version": "0.6.2",
       "desired": "disabled"
     },
     {
-      "id": "container",
-      "version": "0.6.7",
-      "desired": "disabled"
-    },
-    {
-      "id": "app-deploy",
-      "version": "0.4.3",
-      "desired": "disabled"
-    },
-    {
-      "id": "terminal",
-      "version": "0.2.3",
-      "desired": "disabled"
-    },
-    {
-      "id": "process",
-      "version": "0.3.1",
-      "desired": "disabled"
-    },
-    {
-      "id": "discover",
-      "version": "0.3.2",
-      "desired": "disabled"
-    },
-    {
-      "id": "service",
+      "id": "network",
       "version": "0.2.2",
       "desired": "disabled"
     },
     {
+      "id": "runtime-php",
+      "version": "0.4.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "runtime-node",
+      "version": "0.4.3",
+      "desired": "disabled"
+    },
+    {
+      "id": "runtime-python",
+      "version": "0.5.2",
+      "desired": "disabled"
+    },
+    {
+      "id": "db-mysql",
+      "version": "0.10.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "db-postgres",
+      "version": "0.11.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "redis",
+      "version": "0.8.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "backup",
+      "version": "0.7.2",
+      "desired": "disabled"
+    },
+    {
+      "id": "firewall",
+      "version": "0.5.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "waf",
+      "version": "0.9.1",
+      "desired": "disabled"
+    },
+    {
+      "id": "container",
+      "version": "0.6.8",
+      "desired": "disabled"
+    },
+    {
+      "id": "app-deploy",
+      "version": "0.4.4",
+      "desired": "disabled"
+    },
+    {
+      "id": "terminal",
+      "version": "0.2.4",
+      "desired": "disabled"
+    },
+    {
+      "id": "process",
+      "version": "0.3.2",
+      "desired": "disabled"
+    },
+    {
+      "id": "discover",
+      "version": "0.3.3",
+      "desired": "disabled"
+    },
+    {
+      "id": "service",
+      "version": "0.2.3",
+      "desired": "disabled"
+    },
+    {
       "id": "sysconfig",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "desired": "disabled"
     }
   ]

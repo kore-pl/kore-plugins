@@ -7,27 +7,27 @@
   "plugins": [
     {
       "id": "db-mysql",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "desired": "enabled"
     },
     {
       "id": "db-postgres",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "desired": "disabled"
     },
     {
       "id": "file",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "desired": "enabled"
     },
     {
       "id": "backup",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "desired": "enabled"
     },
     {
       "id": "redis",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "desired": "enabled"
     }
   ]

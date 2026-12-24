@@ -7,32 +7,32 @@
   "plugins": [
     {
       "id": "site",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "desired": "enabled"
     },
     {
       "id": "ssl",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "desired": "enabled"
     },
     {
       "id": "monitor",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "desired": "enabled"
     },
     {
       "id": "logs",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "desired": "enabled"
     },
     {
       "id": "runtime-php",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "desired": "enabled"
     },
     {
       "id": "db-mysql",
-      "version": "0.10.0",
+      "version": "0.10.1",
       "desired": "enabled"
     }
   ]

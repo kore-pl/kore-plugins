@@ -7,17 +7,17 @@
   "plugins": [
     {
       "id": "echo",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "desired": "enabled"
     },
     {
       "id": "runtime-node",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "desired": "enabled"
     },
     {
       "id": "runtime-python",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "desired": "enabled"
     }
   ]
