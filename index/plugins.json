@@ -224,7 +224,7 @@
       "size_bytes": 2972395,
       "sha256": "f7b372ac49f86c7098567cfd1db2d87318c17ad9bea98cf946d0857882570cd3",
       "download_url": "https://github.com/kore-pl/kore-plugin-db-mysql/releases/download/v0.10.1/db-mysql-0.10.1.tar.gz",
-      "requires_kore": ">=0.1.0 <0.3.0",
+      "requires_kore": ">=0.1.15 <0.3.0",
       "depends_on": [],
       "conflicts": [
         "db-postgres"
@@ -242,7 +242,7 @@
       "size_bytes": 3060823,
       "sha256": "c7d9ef9c54a5e928728fa9b6a12a308e60658695daf1d26f053f2c1f982ade1a",
       "download_url": "https://github.com/kore-pl/kore-plugin-db-postgres/releases/download/v0.11.1/db-postgres-0.11.1.tar.gz",
-      "requires_kore": ">=0.1.0 <0.3.0",
+      "requires_kore": ">=0.1.15 <0.3.0",
       "depends_on": [],
       "conflicts": [
         "db-mysql"
@@ -260,7 +260,7 @@
       "size_bytes": 2957331,
       "sha256": "9dbb797b59670c241df4b52ff6627bcd01d9cf0a469d4f160d73a33700ee560d",
       "download_url": "https://github.com/kore-pl/kore-plugin-redis/releases/download/v0.8.1/redis-0.8.1.tar.gz",
-      "requires_kore": ">=0.1.0 <0.3.0",
+      "requires_kore": ">=0.1.15 <0.3.0",
       "depends_on": [],
       "conflicts": [],
       "scenario_tags": [
@@ -360,7 +360,7 @@
       "size_bytes": 2963439,
       "sha256": "1720d39177e8b96f713a5c42803479d0c7a4d02f4dcdd90d978e6d8a1fc1e85d",
       "download_url": "https://github.com/kore-pl/kore-plugin-network/releases/download/v0.2.2/network-0.2.2.tar.gz",
-      "requires_kore": ">=0.1.0 <0.3.0",
+      "requires_kore": ">=0.1.15 <0.3.0",
       "depends_on": [],
       "conflicts": [],
       "scenario_tags": [
