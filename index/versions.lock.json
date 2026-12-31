@@ -1340,6 +1340,10 @@
       {
         "version": "0.1.0",
         "sha256": "7334e58a1207d22312510cab4a5a48514c669eebd32ac853afc05cc29c3dbc61"
+      },
+      {
+        "version": "0.1.1",
+        "sha256": "3000857bc6a7befe849df52550ed3a797251d2922e0dde4e3ee25d3543945f80"
       }
     ],
     "panel-desktop": [
